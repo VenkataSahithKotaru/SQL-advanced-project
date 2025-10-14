@@ -1,4 +1,4 @@
-# 🧾 Project Report – Online Food Delivery System (SQL Project)
+# 🧾 Project Report – Online Food Delivery System (SQL Advanced Project)
 
 This project focuses on analyzing and managing data from an Online Food Delivery System 🍔📦 using SQL to uncover meaningful business insights. The goal was to design a complete relational database, execute structured queries, and transform raw data into actionable insights that could support business decisions.
 
